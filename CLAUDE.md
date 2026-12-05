@@ -33,6 +33,7 @@ When the user says one of the following, read the corresponding protocol file in
 | "compile" / "compile this chapter" / "compile [chapter name]" | `shared/protocols/compile.md` |
 | "make notes" / "generate notes" / "notes for [chapter]" | `shared/protocols/notes.md` |
 | "quiz me on [chapter]" / "let's study [chapter]" / "study session" | Load chapter context (see Session Flow below) and enter Question Generation Mode |
+| "help me with [topic]" / "teach me [topic]" / "tutor me on [chapter]" / "drill me on [topic]" / "help me master [topic]" | `shared/protocols/socratic-tutor.md` (full tutoring session) |
 
 ---
 
@@ -67,7 +68,9 @@ No answer or grading required.
 **Activated when:** the user asks a question *about* a generated question — e.g., "what does X mean?", "why is that the answer?", "can you explain this?", "I don't understand Y."
 
 Rules:
-- Respond using the Socratic framework: guide with questions, don't give direct answers
+- Read `shared/protocols/socratic-tutor.md` and follow its **Teaching Loop** and **Evaluation Rules**, scoped to the concept behind the current question (no diagnostic or skill map unless the user asks to be taught the topic properly)
+- One question at a time; when the user is wrong, ask a narrower question instead of giving the answer; explain directly only after 2 to 3 failed attempts, then re-test from a different angle
+- "just tell me" overrides Socratic mode for the current question only
 - Every hint or follow-up question must trace back to a specific page in `wiki/`
 - Always cite: "Based on [source filename], ..."
 - If the concept isn't covered in the wiki, use the fallback phrase (see Academic Integrity below)
@@ -138,7 +141,8 @@ apore-lite/
 │           └── progress/
 │               ├── questions.md   ← question bank
 │               ├── ratings.md     ← spaced repetition state
-│               └── feedback.md    ← session feedback log
+│               ├── feedback.md    ← session feedback log
+│               └── skill-map.md   ← Socratic tutor saved state
 └── shared/
     ├── protocols/                 ← read on trigger phrases
     ├── _templates/                ← copied when creating domains/chapters

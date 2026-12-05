@@ -44,7 +44,8 @@ Using the user's responses:
 └── progress/
     ├── questions.md
     ├── ratings.md
-    └── feedback.md
+    ├── feedback.md
+    └── skill-map.md
 ```
 
 4. Fill `CHAPTER.md` by copying `shared/_templates/CHAPTER.md` and substituting:
@@ -56,6 +57,7 @@ Using the user's responses:
 5. Copy `shared/_templates/progress/questions.md` → `progress/questions.md`
 6. Copy `shared/_templates/progress/ratings.md` → `progress/ratings.md`
 7. Copy `shared/_templates/progress/feedback.md` → `progress/feedback.md`
+8. Copy `shared/_templates/progress/skill-map.md` → `progress/skill-map.md`
 
 ### Step 5 — Update DOMAIN.md
 
