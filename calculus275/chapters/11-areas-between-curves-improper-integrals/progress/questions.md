@@ -323,3 +323,21 @@
 **Focus Area:** infinite region whose area is infinite
 **Question:** True or false: the region between y = 1/x and y = 1/x² for x ≥ 1 has finite area, since both curves approach 0.
 **Answer:** False. ∫₁^∞ (1/x − 1/x²) dx diverges, since ∫₁ᴿ dx/x → ∞ while ∫₁ᴿ dx/x² → 1. The area is infinite. See `infinite-region-areas.md`.
+
+## Q035
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** comparison-test
+**Focus Area:** choosing a bound and direction
+**Question:** Use the comparison test to decide whether each converges, stating your bound: (a) ∫₁^∞ (3 + cos x)/√x dx (b) ∫₁^∞ e^{−2x²} dx
+**Answer:** (a) 3 + cos x ≥ 2, so (3 + cos x)/√x ≥ 2/√x > 0, and ∫₁^∞ x^{−1/2} dx diverges (p = 1/2 ≤ 1): diverges. (b) For x ≥ 1, x² ≥ x so e^{−2x²} ≤ e^{−2x}, and ∫₁^∞ e^{−2x} dx = e^{−2}/2 converges: converges. See `comparison-test.md`.
+
+## Q036
+**Status:** active
+**Type:** conceptual
+**Difficulty:** intermediate
+**Topic:** comparison-test
+**Focus Area:** an upper bound by a divergent integral
+**Question:** A student argues that ∫ₑ^∞ dx/(x ln x) converges because 1/(x ln x) ≤ 1/x for x ≥ e. What is wrong with this argument?
+**Answer:** The bound 1/x has a divergent integral, and an upper bound by a divergent integral gives no conclusion. To prove convergence you need an upper bound whose integral converges. In fact ∫ₑ^∞ dx/(x ln x) diverges. See `comparison-test.md`.

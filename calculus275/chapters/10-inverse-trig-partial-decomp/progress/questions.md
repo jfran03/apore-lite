@@ -377,3 +377,12 @@
 **Focus Area:** when a u-substitution suffices for a radical
 **Question:** For ∫ x/√(9 − x²) dx, is a trigonometric substitution needed? Justify and evaluate.
 **Answer:** No. A simpler u-substitution suffices when the derivative of the expression under the radical appears: v = 9 − x², dv = −2x dx gives −(1/2)∫ v^(−1/2) dv = −√(9 − x²) + C. (Compare the 2∫ u du/√(9 − u²) part in `completing-the-square.md`; strategy in `choosing-an-approach.md`.)
+
+## Q041
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** completing-the-square
+**Focus Area:** completing the square then rescaling to an arctangent
+**Question:** Find ∫ dx/(x² − 2x + 10).
+**Answer:** Complete the square: x² − 2x + 10 = (x − 1)² + 9. With u = x − 1 and v = u/3, the denominator is 9(1 + v²) and dx = 3 dv, so the integral is (1/3)∫ dv/(1 + v²) = (1/3) arctan((x − 1)/3) + C. See `tangent-substitution.md`.

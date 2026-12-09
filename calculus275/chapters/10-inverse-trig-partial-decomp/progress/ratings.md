@@ -21,7 +21,7 @@
 | Q012 | active | new | 0 | 0 | — | — |
 | Q013 | active | new | 0 | 0 | — | — |
 | Q014 | active | new | 0 | 0 | — | — |
-| Q015 | active | hard | 1 | 0 | 2026-12-08 | Walked through with tutor: unsure why partial fractions gives nothing for an irreducible quadratic; trouble choosing v = u/2 to turn u² + 4 into 4(1 + v²) |
+| Q015 | active | ok | 2 | 0 | 2026-12-09 | Walked through with tutor: unsure why partial fractions gives nothing for an irreducible quadratic; trouble choosing v = u/2 to turn u² + 4 into 4(1 + v²); 2026-12-09: first split 1/(A+B) into 1/A + 1/B after completing the square; redone correctly with u = x+3, v = u/2 |
 | Q016 | active | new | 0 | 0 | — | — |
 | Q017 | active | new | 0 | 0 | — | — |
 | Q018 | active | new | 0 | 0 | — | — |
@@ -47,3 +47,4 @@
 | Q038 | active | new | 0 | 0 | — | — |
 | Q039 | active | new | 0 | 0 | — | — |
 | Q040 | active | new | 0 | 0 | — | — |
+| Q041 | active | new | 0 | 0 | — | — |

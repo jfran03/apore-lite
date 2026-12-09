@@ -33,7 +33,7 @@
 | Q024 | active | ok | 1 | 1 | 2026-11-02 | — |
 | Q025 | active | new | 0 | 0 | — | — |
 | Q026 | active | new | 0 | 0 | — | — |
-| Q027 | active | hard | 1 | 0 | 2026-11-02 | Second application: did not convert leftover integral back to I and dropped the outer −3/2 factor; did not know what I was |
+| Q027 | active | hard | 2 | 0 | 2026-12-09 | Second application: did not convert leftover integral back to I and dropped the outer −3/2 factor; did not know what I was; 2026-12-09: set up first two parts correctly with hints, but at first substituted J with the wrong sign on the 9/4 I term (did not distribute the outer -3/2 fully); solved with tutor |
 | Q028 | active | new | 0 | 0 | — | — |
 | Q029 | active | new | 0 | 0 | — | — |
 | Q030 | active | new | 0 | 0 | — | — |
@@ -45,3 +45,4 @@
 | Q036 | active | easy | 1 | 1 | 2026-11-02 | — |
 | Q037 | active | new | 0 | 0 | — | — |
 | Q038 | active | easy | 1 | 1 | 2026-12-08 | — |
+| Q039 | active | new | 0 | 0 | — | — |
