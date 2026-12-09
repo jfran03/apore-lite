@@ -10,26 +10,26 @@
 | Q001 | active | new | 0 | 0 | — | — |
 | Q002 | active | new | 0 | 0 | — | — |
 | Q003 | active | new | 0 | 0 | — | — |
-| Q004 | active | new | 0 | 0 | — | — |
+| Q004 | active | ok | 1 | 0 | 2026-12-08 | Took a = 8 from a² = 16 (should be 4); used x = 4 cos θ instead of x = 4 sin θ |
 | Q005 | active | new | 0 | 0 | — | — |
 | Q006 | active | new | 0 | 0 | — | — |
 | Q007 | active | new | 0 | 0 | — | — |
 | Q008 | active | new | 0 | 0 | — | — |
 | Q009 | active | new | 0 | 0 | — | — |
 | Q010 | active | new | 0 | 0 | — | — |
-| Q011 | active | new | 0 | 0 | — | — |
+| Q011 | active | ok | 1 | 0 | 2026-12-08 | Walked through with tutor: first took reciprocals term by term (sec² + csc² = 1) instead of dividing by cos² to get 1 + tan² = sec² |
 | Q012 | active | new | 0 | 0 | — | — |
 | Q013 | active | new | 0 | 0 | — | — |
 | Q014 | active | new | 0 | 0 | — | — |
-| Q015 | active | new | 0 | 0 | — | — |
+| Q015 | active | hard | 1 | 0 | 2026-12-08 | Walked through with tutor: unsure why partial fractions gives nothing for an irreducible quadratic; trouble choosing v = u/2 to turn u² + 4 into 4(1 + v²) |
 | Q016 | active | new | 0 | 0 | — | — |
 | Q017 | active | new | 0 | 0 | — | — |
 | Q018 | active | new | 0 | 0 | — | — |
 | Q019 | active | new | 0 | 0 | — | — |
 | Q020 | active | new | 0 | 0 | — | — |
-| Q021 | active | new | 0 | 0 | — | — |
+| Q021 | active | ok | 1 | 0 | 2026-12-08 | Forgot the linear numerator over the irreducible quadratic |
 | Q022 | active | new | 0 | 0 | — | — |
-| Q023 | active | new | 0 | 0 | — | — |
+| Q023 | active | easy | 1 | 1 | 2026-12-08 | — |
 | Q024 | active | new | 0 | 0 | — | — |
 | Q025 | active | new | 0 | 0 | — | — |
 | Q026 | active | new | 0 | 0 | — | — |

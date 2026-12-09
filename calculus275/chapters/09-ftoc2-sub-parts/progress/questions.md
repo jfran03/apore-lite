@@ -350,3 +350,12 @@
 **Focus Area:** consistent variable and limits, changing endpoints
 **Question:** Evaluate ∫₀^{π/4} sin(2x)/(2 + cos(2x)) dx by changing the endpoints before integrating. State which values you use as the u-limits and why you never return to x.
 **Answer:** u = 2 + cos(2x), du = −2 sin(2x) dx; x = 0 ⇒ u = 3, x = π/4 ⇒ u = 2. The integral is −(1/2)∫₃² du/u = (1/2)∫₂³ du/u = (1/2) ln(3/2). Since the limits were changed to u-values before integrating, the u-antiderivative is evaluated at u-limits and there is no need to return to x. See `definite-substitution.md`.
+
+## Q038
+**Status:** active
+**Type:** short-answer
+**Difficulty:** introductory
+**Topic:** substitution-rule
+**Focus Area:** keeping the whole inner expression under the new power
+**Question:** Find ∫ x(2x² + 5)⁴ dx.
+**Answer:** u = 2x² + 5, du = 4x dx, so the integral is (1/4)∫ u⁴ du = (2x² + 5)⁵/20 + C. The power applies to the whole inner expression. See `substitution-rule.md`.
