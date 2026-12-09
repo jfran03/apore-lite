@@ -15,13 +15,13 @@
 | Q006 | active | new | 0 | 0 | — | — |
 | Q007 | active | new | 0 | 0 | — | — |
 | Q008 | active | ok | 1 | 1 | 2026-10-28 | — |
-| Q009 | active | new | 0 | 0 | — | — |
+| Q009 | active | easy | 1 | 0 | 2026-12-08 | Forgot the inner term was more than just the exponent: applied the 3/2 power to e^t only, not to (1 − e^t) |
 | Q010 | active | new | 0 | 0 | — | — |
 | Q011 | active | new | 0 | 0 | — | — |
 | Q012 | active | ok | 1 | 0 | 2026-11-02 | Misread NOT as valid; concept understood |
 | Q013 | active | ok | 1 | 0 | 2026-10-28 | Sign error: subtracted lower minus upper when evaluating; antiderivative of tan not stated |
 | Q014 | active | easy | 1 | 0 | 2026-10-28 | — (skipped, user said understood) |
-| Q015 | active | new | 0 | 0 | — | — |
+| Q015 | active | easy | 1 | 0 | 2026-12-08 | Answered true (one-to-one required); takeaway: changing the integration variable also changes the bounds |
 | Q016 | active | ok | 1 | 0 | 2026-11-02 | Needed to recall odd-power strategy and trig identity; first tried parts, then chose u = cos x instead of sin x |
 | Q017 | active | ok | 1 | 0 | 2026-11-02 | Did not know the strategy for each case of sinᵐx cosⁿx |
 | Q018 | active | new | 0 | 0 | — | — |
@@ -29,7 +29,7 @@
 | Q020 | active | ok | 1 | 0 | 2026-11-02 | Derivation idea right but omitted the product rule start and how to choose U and dV |
 | Q021 | active | ok | 1 | 0 | 2026-10-28 | Did not recall parts formula or the 1·ln x trick (answered e^x + C) |
 | Q022 | active | ok | 1 | 0 | 2026-11-02 | Needed practice; tried converting tan⁻¹ to cos/sin, then chose U = 1 and dV = tan⁻¹x dx |
-| Q023 | active | new | 0 | 0 | — | — |
+| Q023 | active | ok | 1 | 0 | 2026-12-08 | Read cos(3x) as cos x; sign error, caught later that the integral of sin x is −cos x |
 | Q024 | active | ok | 1 | 1 | 2026-11-02 | — |
 | Q025 | active | new | 0 | 0 | — | — |
 | Q026 | active | new | 0 | 0 | — | — |
@@ -37,10 +37,11 @@
 | Q028 | active | new | 0 | 0 | — | — |
 | Q029 | active | new | 0 | 0 | — | — |
 | Q030 | active | new | 0 | 0 | — | — |
-| Q031 | active | new | 0 | 0 | — | — |
+| Q031 | active | ok | 1 | 0 | 2026-12-08 | Process mostly right; forgot some terms or arithmetic (missed e^0 = 1 at the lower endpoint) |
 | Q032 | active | new | 0 | 0 | — | — |
 | Q033 | active | easy | 1 | 1 | 2026-10-28 | — |
 | Q034 | active | new | 0 | 0 | — | — |
 | Q035 | active | ok | 1 | 0 | 2026-11-02 | Misread 3x² as 3x³; method correct |
 | Q036 | active | easy | 1 | 1 | 2026-11-02 | — |
 | Q037 | active | new | 0 | 0 | — | — |
+| Q038 | active | easy | 1 | 1 | 2026-12-08 | — |

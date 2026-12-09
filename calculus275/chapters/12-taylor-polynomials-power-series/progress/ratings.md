@@ -9,7 +9,7 @@
 |----|--------|------------|------------|---------------|-----------|--------------|
 | Q001 | active | new | 0 | 0 | — | — |
 | Q002 | active | new | 0 | 0 | — | — |
-| Q003 | active | new | 0 | 0 | — | — |
+| Q003 | active | hard | 1 | 0 | 2026-12-08 | evaluated derivatives at x instead of the centre c |
 | Q004 | active | new | 0 | 0 | — | — |
 | Q005 | active | new | 0 | 0 | — | — |
 | Q006 | active | new | 0 | 0 | — | — |
@@ -29,7 +29,7 @@
 | Q020 | active | new | 0 | 0 | — | — |
 | Q021 | active | new | 0 | 0 | — | — |
 | Q022 | active | new | 0 | 0 | — | — |
-| Q023 | active | new | 0 | 0 | — | — |
+| Q023 | active | ok | 1 | 1 | 2026-12-08 | — |
 | Q024 | active | new | 0 | 0 | — | — |
 | Q025 | active | new | 0 | 0 | — | — |
 | Q026 | active | new | 0 | 0 | — | — |

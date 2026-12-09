@@ -9,15 +9,15 @@
 |----|--------|------------|------------|---------------|-----------|--------------|
 | Q001 | active | new | 0 | 0 | — | — |
 | Q002 | active | new | 0 | 0 | — | — |
-| Q003 | active | new | 0 | 0 | — | — |
+| Q003 | active | easy | 1 | 1 | 2026-12-08 | — |
 | Q004 | active | new | 0 | 0 | — | — |
 | Q005 | active | new | 0 | 0 | — | — |
 | Q006 | active | new | 0 | 0 | — | — |
 | Q007 | active | new | 0 | 0 | — | — |
 | Q008 | active | new | 0 | 0 | — | — |
-| Q009 | active | new | 0 | 0 | — | — |
+| Q009 | active | easy | 1 | 1 | 2026-12-08 | — |
 | Q010 | active | new | 0 | 0 | — | — |
-| Q011 | active | new | 0 | 0 | — | — |
+| Q011 | active | easy | 1 | 1 | 2026-12-08 | — |
 | Q012 | active | new | 0 | 0 | — | — |
 | Q013 | active | new | 0 | 0 | — | — |
 | Q014 | active | new | 0 | 0 | — | — |
@@ -26,7 +26,7 @@
 | Q017 | active | new | 0 | 0 | — | — |
 | Q018 | active | new | 0 | 0 | — | — |
 | Q019 | active | new | 0 | 0 | — | — |
-| Q020 | active | new | 0 | 0 | — | — |
+| Q020 | active | ok | 1 | 0 | 2026-12-08 | walked through: Type II steps and one-sided limit directions |
 | Q021 | active | new | 0 | 0 | — | — |
 | Q022 | active | new | 0 | 0 | — | — |
 | Q023 | active | new | 0 | 0 | — | — |
@@ -34,7 +34,7 @@
 | Q025 | active | new | 0 | 0 | — | — |
 | Q026 | active | new | 0 | 0 | — | — |
 | Q027 | active | new | 0 | 0 | — | — |
-| Q028 | active | new | 0 | 0 | — | — |
+| Q028 | active | hard | 1 | 0 | 2026-12-08 | unsure of comparison test theory; thought p-test applied to exponentials |
 | Q029 | active | new | 0 | 0 | — | — |
 | Q030 | active | new | 0 | 0 | — | — |
 | Q031 | active | new | 0 | 0 | — | — |
