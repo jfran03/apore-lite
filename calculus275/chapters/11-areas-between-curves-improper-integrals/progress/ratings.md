@@ -34,10 +34,12 @@
 | Q025 | active | new | 0 | 0 | — | — |
 | Q026 | active | new | 0 | 0 | — | — |
 | Q027 | active | new | 0 | 0 | — | — |
-| Q028 | active | hard | 1 | 0 | 2026-12-08 | unsure of comparison test theory; thought p-test applied to exponentials |
+| Q028 | active | hard | 2 | 0 | 2026-12-09 | unsure of comparison test theory; thought p-test applied to exponentials; 2026-12-09: verdicts right but justifications wrong: thought a bound tending to 0 suffices, used sin x/x as a lower bound (not >= 0), replaced e^(-x^2) by e/x^2 (divergent upper bound proves nothing); confused e^(-R) with e/R |
 | Q029 | active | new | 0 | 0 | — | — |
 | Q030 | active | new | 0 | 0 | — | — |
 | Q031 | active | new | 0 | 0 | — | — |
 | Q032 | active | new | 0 | 0 | — | — |
 | Q033 | active | new | 0 | 0 | — | — |
 | Q034 | active | new | 0 | 0 | — | — |
+| Q035 | active | new | 0 | 0 | — | — |
+| Q036 | active | new | 0 | 0 | — | — |

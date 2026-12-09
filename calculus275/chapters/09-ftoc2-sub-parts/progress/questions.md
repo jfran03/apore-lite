@@ -359,3 +359,12 @@
 **Focus Area:** keeping the whole inner expression under the new power
 **Question:** Find ∫ x(2x² + 5)⁴ dx.
 **Answer:** u = 2x² + 5, du = 4x dx, so the integral is (1/4)∫ u⁴ du = (2x² + 5)⁵/20 + C. The power applies to the whole inner expression. See `substitution-rule.md`.
+
+## Q039
+**Status:** active
+**Type:** short-answer
+**Difficulty:** advanced
+**Topic:** repeated-cyclic-parts
+**Focus Area:** cyclic integral, sign care when substituting back
+**Question:** Find ∫ e^(3x) cos(2x) dx.
+**Answer:** Let I = ∫ e^(3x) cos(2x) dx and J = ∫ e^(3x) sin(2x) dx, integrating the exponential each time: I = (1/3)e^(3x) cos(2x) + (2/3)J and J = (1/3)e^(3x) sin(2x) − (2/3)I. Substituting: I = (1/3)e^(3x) cos(2x) + (2/9)e^(3x) sin(2x) − (4/9)I, so (13/9)I = (1/3)e^(3x) cos(2x) + (2/9)e^(3x) sin(2x), and I = (e^(3x)/13)(3 cos(2x) + 2 sin(2x)) + C. See `repeated-cyclic-parts.md`.
