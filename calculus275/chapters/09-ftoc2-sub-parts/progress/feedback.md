@@ -14,3 +14,8 @@
 **Style notes:** {e.g. "need more application questions", "too abstract", "want more MCQs"}
 
 -->
+
+## 2026-12-09
+**Difficulty feel:** not stated
+**Coverage gaps:** none stated
+**Style notes:** "session was good" (ended early after 10 of 20 questions; chapters 11 and 12 not reached)

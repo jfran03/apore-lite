@@ -386,3 +386,39 @@
 **Focus Area:** completing the square then rescaling to an arctangent
 **Question:** Find ∫ dx/(x² − 2x + 10).
 **Answer:** Complete the square: x² − 2x + 10 = (x − 1)² + 9. With u = x − 1 and v = u/3, the denominator is 9(1 + v²) and dx = 3 dv, so the integral is (1/3)∫ dv/(1 + v²) = (1/3) arctan((x − 1)/3) + C. See `tangent-substitution.md`.
+
+## Q042
+**Status:** active
+**Type:** short-answer
+**Difficulty:** introductory
+**Topic:** sine-substitution
+**Focus Area:** substitution for a² − x² and what the radical becomes
+**Question:** For √(25 − x²), give the substitution for x (with its θ-range), dx, and what the radical simplifies to. Show the identity used.
+**Answer:** x = 5 sin θ with −π/2 < θ < π/2, dx = 5 cos θ dθ, and √(25 − 25 sin²θ) = 5 cos θ, using 1 − sin²θ = cos²θ with cos θ > 0. See `sine-substitution.md`.
+
+## Q043
+**Status:** active
+**Type:** true-false
+**Difficulty:** introductory
+**Topic:** partial-fractions-setup
+**Focus Area:** justifying with the discriminant
+**Question:** True or false, with a justification: x² + 4x + 3 is irreducible over ℝ.
+**Answer:** False. The discriminant is 16 − 12 = 4, which is not negative, and x² + 4x + 3 = (x + 1)(x + 3). See `partial-fractions-setup.md`.
+
+## Q044
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** tangent-substitution
+**Focus Area:** choosing x = a tan θ and converting limits
+**Question:** Evaluate ∫₀¹ dx/(1 + x²)^(3/2), converting the limits to θ.
+**Answer:** x = tan θ, dx = sec²θ dθ, (1 + x²)^(3/2) = sec³θ. The limits x = 0 and x = 1 give θ = 0 and θ = π/4. The integral is ∫₀^(π/4) cos θ dθ = √2/2. See `tangent-substitution.md`.
+
+## Q045
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** irreducible-quadratic-factors
+**Focus Area:** logarithm part and arctangent coefficient
+**Question:** Find ∫ (x + 2)/(x² + 9) dx.
+**Answer:** Split: ∫ x/(x² + 9) dx + 2∫ dx/(x² + 9) = (1/2) ln(x² + 9) + (2/3) arctan(x/3) + C. The arctangent form has coefficient 1/a with a = 3. See `partial-fractions-setup.md`.

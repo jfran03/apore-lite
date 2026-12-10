@@ -8,12 +8,12 @@
 | ID | Status | Difficulty | Times Seen | Times Correct | Last Seen | Wrong Reason |
 |----|--------|------------|------------|---------------|-----------|--------------|
 | Q001 | active | ok | 1 | 0 | 2026-11-01 | Did not know the statement of FTC II; reversed order (f(a) − f(b)) and applied it to f instead of antiderivative F |
-| Q002 | active | new | 0 | 0 | — | — |
+| Q002 | active | easy | 1 | 0 | 2026-12-09 | Autopiloted: plugged the endpoints into the integrand instead of the antiderivative |
 | Q003 | active | easy | 1 | 1 | 2026-10-28 | — |
 | Q004 | active | new | 0 | 0 | — | — |
 | Q005 | active | ok | 1 | 0 | 2026-10-28 | Did not know FTC II requires continuity on the interval; sensed the asymptote but did not connect it to FTC |
 | Q006 | active | new | 0 | 0 | — | — |
-| Q007 | active | new | 0 | 0 | — | — |
+| Q007 | active | ok | 1 | 0 | 2026-12-09 | First time seeing total distance; called displacement "position" |
 | Q008 | active | ok | 1 | 1 | 2026-10-28 | — |
 | Q009 | active | easy | 1 | 0 | 2026-12-08 | Forgot the inner term was more than just the exponent: applied the 3/2 power to e^t only, not to (1 − e^t) |
 | Q010 | active | new | 0 | 0 | — | — |
@@ -25,14 +25,14 @@
 | Q016 | active | ok | 1 | 0 | 2026-11-02 | Needed to recall odd-power strategy and trig identity; first tried parts, then chose u = cos x instead of sin x |
 | Q017 | active | ok | 1 | 0 | 2026-11-02 | Did not know the strategy for each case of sinᵐx cosⁿx |
 | Q018 | active | new | 0 | 0 | — | — |
-| Q019 | active | new | 0 | 0 | — | — |
+| Q019 | active | ok | 1 | 0 | 2026-12-09 | Split the log of a sum, and did not distribute the 1/2 to both terms; solved with tutor |
 | Q020 | active | ok | 1 | 0 | 2026-11-02 | Derivation idea right but omitted the product rule start and how to choose U and dV |
 | Q021 | active | ok | 1 | 0 | 2026-10-28 | Did not recall parts formula or the 1·ln x trick (answered e^x + C) |
 | Q022 | active | ok | 1 | 0 | 2026-11-02 | Needed practice; tried converting tan⁻¹ to cos/sin, then chose U = 1 and dV = tan⁻¹x dx |
 | Q023 | active | ok | 1 | 0 | 2026-12-08 | Read cos(3x) as cos x; sign error, caught later that the integral of sin x is −cos x |
 | Q024 | active | ok | 1 | 1 | 2026-11-02 | — |
 | Q025 | active | new | 0 | 0 | — | — |
-| Q026 | active | new | 0 | 0 | — | — |
+| Q026 | active | ok | 1 | 1 | 2026-12-09 | Forgot to distribute the negative on the last term (user asked to count it correct) |
 | Q027 | active | hard | 2 | 0 | 2026-12-09 | Second application: did not convert leftover integral back to I and dropped the outer −3/2 factor; did not know what I was; 2026-12-09: set up first two parts correctly with hints, but at first substituted J with the wrong sign on the 9/4 I term (did not distribute the outer -3/2 fully); solved with tutor |
 | Q028 | active | new | 0 | 0 | — | — |
 | Q029 | active | new | 0 | 0 | — | — |
@@ -45,4 +45,9 @@
 | Q036 | active | easy | 1 | 1 | 2026-11-02 | — |
 | Q037 | active | new | 0 | 0 | — | — |
 | Q038 | active | easy | 1 | 1 | 2026-12-08 | — |
-| Q039 | active | new | 0 | 0 | — | — |
+| Q039 | active | ok | 1 | 0 | 2026-12-09 | Dropped the negative from v = -(1/2) cos(2x) in the uv term of the second round of parts |
+| Q040 | active | new | 0 | 0 | - | - |
+| Q041 | active | new | 0 | 0 | - | - |
+| Q042 | active | new | 0 | 0 | - | - |
+| Q043 | active | new | 0 | 0 | - | - |
+| Q044 | active | new | 0 | 0 | - | - |
