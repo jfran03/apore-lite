@@ -368,3 +368,48 @@
 **Focus Area:** cyclic integral, sign care when substituting back
 **Question:** Find ∫ e^(3x) cos(2x) dx.
 **Answer:** Let I = ∫ e^(3x) cos(2x) dx and J = ∫ e^(3x) sin(2x) dx, integrating the exponential each time: I = (1/3)e^(3x) cos(2x) + (2/3)J and J = (1/3)e^(3x) sin(2x) − (2/3)I. Substituting: I = (1/3)e^(3x) cos(2x) + (2/9)e^(3x) sin(2x) − (4/9)I, so (13/9)I = (1/3)e^(3x) cos(2x) + (2/9)e^(3x) sin(2x), and I = (e^(3x)/13)(3 cos(2x) + 2 sin(2x)) + C. See `repeated-cyclic-parts.md`.
+
+## Q040
+**Status:** active
+**Type:** short-answer
+**Difficulty:** introductory
+**Topic:** ftoc-part-2
+**Focus Area:** evaluating the antiderivative, not the integrand, at the endpoints
+**Question:** Evaluate ∫₁⁴ x^(−1/2) dx. State the antiderivative before you plug in any endpoint.
+**Answer:** An antiderivative is F(x) = 2x^(1/2). The integral is F(4) − F(1) = 4 − 2 = 2. See `ftoc-part-2.md`.
+
+## Q041
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** ftoc-part-2
+**Focus Area:** displacement versus total distance
+**Question:** A particle has velocity v(t) = t − 1 on [0, 2]. Find its displacement and its total distance travelled.
+**Answer:** Displacement: ∫₀² (t − 1) dt = 0. Total distance: ∫₀² |t − 1| dt = ∫₀¹ (1 − t) dt + ∫₁² (t − 1) dt = 1/2 + 1/2 = 1. See `ftoc-part-2.md`.
+
+## Q042
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** substitution-rule
+**Focus Area:** logarithm of a sum, distributing a constant factor
+**Question:** Find ∫ e^(4x)/(1 + e^(2x)) dx.
+**Answer:** u = e^(2x), du = 2e^(2x) dx, so the integral is (1/2)∫ u/(1 + u) du = (1/2)∫ (1 − 1/(1 + u)) du = (1/2)e^(2x) − (1/2) ln(1 + e^(2x)) + C. The 1/2 multiplies both terms, and ln(1 + u) does not split. See `substitution-rule.md`.
+
+## Q043
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** repeated-cyclic-parts
+**Focus Area:** distributing a negative across repeated parts
+**Question:** Find ∫ (ln x)² dx.
+**Answer:** Parts with U = (ln x)², dV = dx: x(ln x)² − 2∫ ln x dx = x(ln x)² − 2(x ln x − x) + C = x(ln x)² − 2x ln x + 2x + C. See `repeated-cyclic-parts.md`.
+
+## Q044
+**Status:** active
+**Type:** short-answer
+**Difficulty:** advanced
+**Topic:** repeated-cyclic-parts
+**Focus Area:** cyclic integral, sign of v for trig factors
+**Question:** Find ∫ e^(2x) sin(3x) dx, taking U = e^(2x) in both rounds of parts. Watch the sign of v each time.
+**Answer:** Let I = ∫ e^(2x) sin(3x) dx. With v = −(1/3) cos(3x): I = −(1/3)e^(2x) cos(3x) + (2/3)∫ e^(2x) cos(3x) dx. With v = (1/3) sin(3x): ∫ e^(2x) cos(3x) dx = (1/3)e^(2x) sin(3x) − (2/3)I. So I = −(1/3)e^(2x) cos(3x) + (2/9)e^(2x) sin(3x) − (4/9)I, giving I = (e^(2x)/13)(2 sin(3x) − 3 cos(3x)) + C. See `repeated-cyclic-parts.md`.
