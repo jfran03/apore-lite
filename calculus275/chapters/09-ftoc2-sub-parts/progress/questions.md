@@ -413,3 +413,21 @@
 **Focus Area:** cyclic integral, sign of v for trig factors
 **Question:** Find ∫ e^(2x) sin(3x) dx, taking U = e^(2x) in both rounds of parts. Watch the sign of v each time.
 **Answer:** Let I = ∫ e^(2x) sin(3x) dx. With v = −(1/3) cos(3x): I = −(1/3)e^(2x) cos(3x) + (2/3)∫ e^(2x) cos(3x) dx. With v = (1/3) sin(3x): ∫ e^(2x) cos(3x) dx = (1/3)e^(2x) sin(3x) − (2/3)I. So I = −(1/3)e^(2x) cos(3x) + (2/9)e^(2x) sin(3x) − (4/9)I, giving I = (e^(2x)/13)(2 sin(3x) − 3 cos(3x)) + C. See `repeated-cyclic-parts.md`.
+
+## Q045
+**Status:** active
+**Type:** short-answer
+**Difficulty:** introductory
+**Topic:** ftoc-part-2
+**Focus Area:** power rule with a fractional exponent, dividing by the new exponent
+**Question:** Evaluate ∫₁⁸ x^(−2/3) dx. Check your antiderivative by differentiating it before you plug in any endpoint.
+**Answer:** An antiderivative is F(x) = x^(1/3)/(1/3) = 3x^(1/3), and F′(x) = x^(−2/3). The integral is F(8) − F(1) = 6 − 3 = 3. See `ftoc-part-2.md`.
+
+## Q046
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** ftoc-part-2
+**Focus Area:** total distance by splitting where velocity changes sign
+**Question:** A particle has velocity v(t) = t² − 4 on [0, 3]. Find its displacement and its total distance travelled.
+**Answer:** Displacement: ∫₀³ (t² − 4) dt = [t³/3 − 4t]₀³ = −3. v changes sign at t = 2, so total distance is ∫₀² (4 − t²) dt + ∫₂³ (t² − 4) dt = 16/3 + 7/3 = 23/3. See `ftoc-part-2.md`.
