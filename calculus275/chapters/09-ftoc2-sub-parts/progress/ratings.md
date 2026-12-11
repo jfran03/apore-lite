@@ -46,8 +46,10 @@
 | Q037 | active | new | 0 | 0 | — | — |
 | Q038 | active | easy | 1 | 1 | 2026-12-08 | — |
 | Q039 | active | ok | 1 | 0 | 2026-12-09 | Dropped the negative from v = -(1/2) cos(2x) in the uv term of the second round of parts |
-| Q040 | active | new | 0 | 0 | - | - |
-| Q041 | active | new | 0 | 0 | - | - |
+| Q040 | active | easy | 1 | 0 | 2026-12-10 | Antiderivative of x^(-1/2): multiplied by 1/2 instead of dividing by it (got sqrt(x)/2, not 2 sqrt(x)) |
+| Q041 | active | ok | 1 | 0 | 2026-12-10 | Total distance: took the absolute value of the integral instead of integrating the absolute value; forgot to split where v changes sign |
 | Q042 | active | new | 0 | 0 | - | - |
 | Q043 | active | new | 0 | 0 | - | - |
 | Q044 | active | new | 0 | 0 | - | - |
+| Q045 | active | new | 0 | 0 | - | - |
+| Q046 | active | new | 0 | 0 | - | - |
