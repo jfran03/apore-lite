@@ -14,3 +14,8 @@
 **Style notes:** {e.g. "need more application questions", "too abstract", "want more MCQs"}
 
 -->
+
+## 2026-12-12
+**Difficulty feel:** about right
+**Coverage gaps:** none noted
+**Style notes:** "session was good"
