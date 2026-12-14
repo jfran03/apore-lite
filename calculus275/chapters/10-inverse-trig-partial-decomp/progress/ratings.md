@@ -50,5 +50,5 @@
 | Q041 | active | new | 0 | 0 | — | — |
 | Q042 | active | new | 0 | 0 | - | - |
 | Q043 | active | new | 0 | 0 | - | - |
-| Q044 | active | new | 0 | 0 | - | - |
+| Q044 | active | ok | 1 | 1 | 2026-12-14 | - |
 | Q045 | active | new | 0 | 0 | - | - |
