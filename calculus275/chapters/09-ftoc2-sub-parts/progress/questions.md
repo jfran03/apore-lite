@@ -431,3 +431,21 @@
 **Focus Area:** total distance by splitting where velocity changes sign
 **Question:** A particle has velocity v(t) = t² − 4 on [0, 3]. Find its displacement and its total distance travelled.
 **Answer:** Displacement: ∫₀³ (t² − 4) dt = [t³/3 − 4t]₀³ = −3. v changes sign at t = 2, so total distance is ∫₀² (4 − t²) dt + ∫₂³ (t² − 4) dt = 16/3 + 7/3 = 23/3. See `ftoc-part-2.md`.
+
+## Q047
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** ftoc-part-2
+**Focus Area:** total distance with two sign changes, negating the negative piece
+**Question:** A particle has velocity v(t) = 3t² − 12t + 9 on [0, 4]. Find its displacement and its total distance travelled.
+**Answer:** Antiderivative F(t) = t³ − 6t² + 9t. Displacement: F(4) − F(0) = 4. v = 3(t − 1)(t − 3) changes sign at t = 1 and t = 3, and is negative on (1, 3), so the distance is [F(1) − F(0)] − [F(3) − F(1)] + [F(4) − F(3)] = 4 + 4 + 4 = 12. See `ftoc-part-2.md`.
+
+## Q048
+**Status:** active
+**Type:** short-answer
+**Difficulty:** intermediate
+**Topic:** integration-by-parts
+**Focus Area:** subtracting the second integral in definite parts
+**Question:** Evaluate ∫ from 1 to e of x³ ln x dx.
+**Answer:** U = ln x, dV = x³ dx, so dU = dx/x, V = x⁴/4. [x⁴ ln x/4]₁ᵉ − (1/4)∫₁ᵉ x³ dx = e⁴/4 − (e⁴ − 1)/16 = (3e⁴ + 1)/16. See `integration-by-parts.md`.

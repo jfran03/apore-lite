@@ -17,21 +17,21 @@
 | Q008 | active | ok | 1 | 1 | 2026-10-28 | — |
 | Q009 | active | easy | 1 | 0 | 2026-12-08 | Forgot the inner term was more than just the exponent: applied the 3/2 power to e^t only, not to (1 − e^t) |
 | Q010 | active | new | 0 | 0 | — | — |
-| Q011 | active | new | 0 | 0 | — | — |
+| Q011 | active | ok | 1 | 0 | 2026-12-13 | Solved with help: thought it was partial fractions; misplaced the square root of u; dropped the 2 on the middle term |
 | Q012 | active | ok | 1 | 0 | 2026-11-02 | Misread NOT as valid; concept understood |
 | Q013 | active | ok | 1 | 0 | 2026-10-28 | Sign error: subtracted lower minus upper when evaluating; antiderivative of tan not stated |
 | Q014 | active | easy | 1 | 0 | 2026-10-28 | — (skipped, user said understood) |
 | Q015 | active | easy | 1 | 0 | 2026-12-08 | Answered true (one-to-one required); takeaway: changing the integration variable also changes the bounds |
 | Q016 | active | ok | 1 | 0 | 2026-11-02 | Needed to recall odd-power strategy and trig identity; first tried parts, then chose u = cos x instead of sin x |
 | Q017 | active | ok | 1 | 0 | 2026-11-02 | Did not know the strategy for each case of sinᵐx cosⁿx |
-| Q018 | active | new | 0 | 0 | — | — |
+| Q018 | active | ok | 1 | 1 | 2026-12-13 | - |
 | Q019 | active | ok | 1 | 0 | 2026-12-09 | Split the log of a sum, and did not distribute the 1/2 to both terms; solved with tutor |
 | Q020 | active | ok | 1 | 0 | 2026-11-02 | Derivation idea right but omitted the product rule start and how to choose U and dV |
 | Q021 | active | ok | 1 | 0 | 2026-10-28 | Did not recall parts formula or the 1·ln x trick (answered e^x + C) |
 | Q022 | active | ok | 1 | 0 | 2026-11-02 | Needed practice; tried converting tan⁻¹ to cos/sin, then chose U = 1 and dV = tan⁻¹x dx |
 | Q023 | active | ok | 1 | 0 | 2026-12-08 | Read cos(3x) as cos x; sign error, caught later that the integral of sin x is −cos x |
 | Q024 | active | ok | 1 | 1 | 2026-11-02 | — |
-| Q025 | active | new | 0 | 0 | — | — |
+| Q025 | active | ok | 1 | 0 | 2026-12-14 | Multiplied uv by the integral of v du instead of subtracting; watch ln(e^2) = 2 |
 | Q026 | active | ok | 1 | 1 | 2026-12-09 | Forgot to distribute the negative on the last term (user asked to count it correct) |
 | Q027 | active | hard | 2 | 0 | 2026-12-09 | Second application: did not convert leftover integral back to I and dropped the outer −3/2 factor; did not know what I was; 2026-12-09: set up first two parts correctly with hints, but at first substituted J with the wrong sign on the 9/4 I term (did not distribute the outer -3/2 fully); solved with tutor |
 | Q028 | active | new | 0 | 0 | — | — |
@@ -50,6 +50,8 @@
 | Q041 | active | ok | 1 | 0 | 2026-12-10 | Total distance: took the absolute value of the integral instead of integrating the absolute value; forgot to split where v changes sign |
 | Q042 | active | new | 0 | 0 | - | - |
 | Q043 | active | new | 0 | 0 | - | - |
-| Q044 | active | new | 0 | 0 | - | - |
+| Q044 | active | ok | 1 | 1 | 2026-12-14 | - |
 | Q045 | active | new | 0 | 0 | - | - |
-| Q046 | active | new | 0 | 0 | - | - |
+| Q046 | active | ok | 1 | 0 | 2026-12-13 | Total distance: left out [1, 2] when splitting and did not flip the sign where v < 0 |
+| Q047 | active | new | 0 | 0 | - | - |
+| Q048 | active | new | 0 | 0 | - | - |
